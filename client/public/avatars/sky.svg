@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="sky avatar">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#1e1b4b"/></linearGradient><radialGradient id="g" cx="0.2" cy="0.15" r="0.85"><stop offset="0" stop-color="#bfdbfe" stop-opacity=".55"/><stop offset="1" stop-color="#bfdbfe" stop-opacity="0"/></radialGradient><clipPath id="c"><circle cx="48" cy="48" r="48"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="96" height="96" fill="url(#b)"/><rect width="96" height="96" fill="url(#g)"/>
+  <circle cx="48" cy="17" r="10" fill="#1e1b4b"/>
+  <path d="M12 100c3-21 17-32 36-32s33 11 36 32z" fill="#fbbf24"/>
+  <path d="M39 68h18v14H39z" fill="#9a6142"/>
+  <path d="M27 43c0-16 9-26 21-26s21 10 21 26c0 16-8 29-21 29S27 59 27 43z" fill="#b37750"/>
+  <path d="M24 46c-2-19 9-31 24-31s26 12 24 31c-3-8-8-14-13-17-7 5-18 7-28 3-2 4-5 8-7 14z" fill="#1e1b4b"/>
+  <circle cx="40" cy="47" r="2" fill="#1e1b4b"/><circle cx="56" cy="47" r="2" fill="#1e1b4b"/>
+  <path d="M42 57c4 3.5 9 3.5 13 0" fill="none" stroke="#6e3f24" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="67" cy="52" r="2.4" fill="#fde68a"/>
+  <path d="M30 80c10 7 26 7 36 0" fill="none" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/></g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="leo avatar">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fde68a"/><stop offset="1" stop-color="#fb923c"/></linearGradient><radialGradient id="g" cx="0.78" cy="0.12" r="0.8"><stop offset="0" stop-color="#fffbeb" stop-opacity=".8"/><stop offset="1" stop-color="#fffbeb" stop-opacity="0"/></radialGradient><clipPath id="c"><circle cx="48" cy="48" r="48"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="96" height="96" fill="url(#b)"/><rect width="96" height="96" fill="url(#g)"/>
+  <path d="M13 100c3-21 16-32 35-32s32 11 35 32z" fill="#15803d"/>
+  <path d="M38 68h20v14H38z" fill="#c68b62"/>
+  <path d="M27 45c0-17 9-27 21-27s21 10 21 27c0 16-8 29-21 29S27 61 27 45z" fill="#d99a6c"/>
+  <path d="M23 45c-1-19 10-31 25-31 9 0 16 3 21 9 3 4 5 9 5 15-4-4-8-6-13-7-7 6-20 8-31 4-2 3-5 6-7 10z" fill="#4a2c1a"/>
+  <circle cx="33" cy="34" r="7" fill="#4a2c1a"/><circle cx="45" cy="26" r="8" fill="#4a2c1a"/><circle cx="58" cy="27" r="8" fill="#4a2c1a"/><circle cx="66" cy="35" r="6" fill="#4a2c1a"/>
+  <circle cx="40" cy="49" r="2" fill="#3b2416"/><circle cx="56" cy="49" r="2" fill="#3b2416"/>
+  <circle cx="35" cy="55" r="1" fill="#9a5b3c"/><circle cx="39" cy="57" r="1" fill="#9a5b3c"/><circle cx="61" cy="55" r="1" fill="#9a5b3c"/><circle cx="57" cy="57" r="1" fill="#9a5b3c"/>
+  <path d="M42 59c4 4 12 4 16 0" fill="none" stroke="#7c3f22" stroke-width="2.2" stroke-linecap="round"/></g>
+</svg>

@@ -1,0 +1,347 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: oklch(0.985 0.004 278);
+  --foreground: oklch(0.235 0.035 278);
+  --card: oklch(0.998 0.001 278);
+  --card-foreground: var(--foreground);
+  --popover: var(--card);
+  --popover-foreground: var(--foreground);
+  --muted: oklch(0.958 0.008 278);
+  --muted-foreground: oklch(0.465 0.03 278);
+  --border: oklch(0.905 0.012 278);
+  --input: oklch(0.855 0.016 278);
+  --primary: oklch(0.47 0.19 280);
+  --primary-foreground: oklch(0.985 0.004 278);
+  --brand-surface: #4338ca;
+  --brand-surface-foreground: #ffffff;
+  --secondary: oklch(0.948 0.016 278);
+  --secondary-foreground: var(--foreground);
+  --accent: oklch(0.94 0.035 280);
+  --accent-foreground: oklch(0.35 0.14 280);
+  --destructive: oklch(0.56 0.21 27);
+  --destructive-foreground: oklch(0.99 0 0);
+  --success: oklch(0.52 0.13 156);
+  --warning: oklch(0.55 0.145 67);
+  --info: oklch(0.55 0.16 245);
+  --ring: oklch(0.55 0.17 280);
+  --sidebar: oklch(0.975 0.006 278);
+  --radius: 0.625rem;
+  --brand-mark: #4338ca;
+  --brand-on-mark: #ffffff;
+  --brand-dot: #f6b45c;
+  --brand-accent: oklch(0.79 0.12 70);
+  --shadow-card:
+    0 1px 2px 0 oklch(0.235 0.035 278 / 0.05),
+    0 1px 1px -1px oklch(0.235 0.035 278 / 0.04);
+  --shadow-card-hover:
+    0 8px 20px -10px oklch(0.235 0.035 278 / 0.2),
+    0 1px 2px 0 oklch(0.235 0.035 278 / 0.05);
+  --shadow-pop:
+    0 20px 48px -16px oklch(0.235 0.035 278 / 0.24),
+    0 4px 12px -4px oklch(0.235 0.035 278 / 0.1);
+}
+
+.dark {
+  --background: oklch(0.165 0.022 280);
+  --foreground: oklch(0.955 0.008 278);
+  --card: oklch(0.205 0.026 280);
+  --muted: oklch(0.255 0.027 280);
+  --muted-foreground: oklch(0.74 0.025 278);
+  --border: oklch(0.3 0.028 280);
+  --input: oklch(0.345 0.03 280);
+  --primary: oklch(0.75 0.135 280);
+  --primary-foreground: oklch(0.17 0.025 280);
+  --brand-surface: #3f35c7;
+  --brand-surface-foreground: #ffffff;
+  --secondary: oklch(0.25 0.027 280);
+  --accent: oklch(0.29 0.055 280);
+  --accent-foreground: oklch(0.87 0.075 280);
+  --destructive: oklch(0.67 0.2 27);
+  /* Dark ink on the bright red surface keeps destructive buttons and badges at AA. */
+  --destructive-foreground: oklch(0.16 0.035 27);
+  --success: oklch(0.77 0.12 158);
+  --warning: oklch(0.82 0.125 78);
+  --info: oklch(0.76 0.115 245);
+  --ring: oklch(0.74 0.14 280);
+  --sidebar: oklch(0.185 0.024 280);
+  --brand-mark: #5b50e8;
+  --brand-on-mark: #ffffff;
+  --brand-dot: #f6b45c;
+  --shadow-card: 0 1px 2px 0 oklch(0 0 0 / 0.26);
+  --shadow-card-hover:
+    0 8px 22px -10px oklch(0 0 0 / 0.55),
+    0 1px 2px 0 oklch(0 0 0 / 0.25);
+  --shadow-pop:
+    0 24px 56px -16px oklch(0 0 0 / 0.6),
+    0 4px 14px -4px oklch(0 0 0 / 0.35);
+}
+
+@theme inline {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-info: var(--info);
+  --color-sidebar: var(--sidebar);
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.625rem;
+  --radius-xl: 0.875rem;
+  --radius-2xl: 1rem;
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  html {
+    color-scheme: light;
+    -webkit-tap-highlight-color: transparent;
+  }
+  html.dark {
+    color-scheme: dark;
+  }
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    letter-spacing: -0.006em;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  ::selection {
+    background: var(--primary);
+    color: var(--primary-foreground);
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+  button,
+  [role="button"],
+  a {
+    touch-action: manipulation;
+  }
+  /* Toasts follow the app theme instead of the OS colour scheme. */
+  [data-sonner-toaster] {
+    --normal-bg: var(--card);
+    --normal-text: var(--foreground);
+    --normal-border: var(--border);
+    --border-radius: var(--radius-lg);
+    font-family: var(--font-sans);
+  }
+  [data-sonner-toast] {
+    box-shadow: var(--shadow-pop);
+  }
+}
+
+/* Reverse mark on the brand-indigo auth panel. */
+.stm-mark-inverse {
+  --brand-mark: #ffffff;
+  --brand-on-mark: #4338ca;
+  --brand-dot: #f6b45c;
+}
+
+@keyframes overlay-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes dialog-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -48%) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+@keyframes menu-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes drawer-in {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes progress-slide {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(250%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Decorative local artwork backdrops: richer behind the auth screen, quieter behind the workspace. */
+.auth-backdrop,
+.app-backdrop {
+  background-color: var(--background);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.auth-backdrop {
+  background-image: url("/backgrounds/login-light.svg");
+}
+
+.dark .auth-backdrop {
+  background-image: url("/backgrounds/login-dark.svg");
+}
+
+.app-backdrop {
+  background-image: url("/backgrounds/workspace-light.svg");
+}
+
+.dark .app-backdrop {
+  background-image: url("/backgrounds/workspace-dark.svg");
+}
+
+/* TipTap editable content (DocumentEditor). */
+.document-editor {
+  color: var(--foreground);
+  line-height: 1.75;
+}
+.document-editor > :first-child {
+  margin-top: 0;
+}
+.document-editor > * + * {
+  margin-top: 0.55rem;
+}
+.document-editor h1 {
+  font-family: var(--font-display);
+  font-size: 1.875rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+  margin-top: 1.4rem;
+}
+.document-editor h2 {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.025em;
+  margin-top: 1.2rem;
+}
+.document-editor h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -0.015em;
+  margin-top: 1rem;
+}
+.document-editor p {
+  margin: 0.5rem 0;
+}
+.document-editor ul {
+  list-style: disc;
+  padding-left: 1.4rem;
+  margin: 0.6rem 0;
+}
+.document-editor ol {
+  list-style: decimal;
+  padding-left: 1.4rem;
+  margin: 0.6rem 0;
+}
+.document-editor li::marker {
+  color: var(--muted-foreground);
+}
+.document-editor li p {
+  margin: 0.15rem 0;
+}
+.document-editor blockquote {
+  border-left: 2px solid var(--primary);
+  padding: 0.15rem 0 0.15rem 0.9rem;
+  margin: 0.9rem 0;
+  color: var(--muted-foreground);
+  font-style: italic;
+}
+.document-editor code {
+  background: var(--muted);
+  border-radius: 4px;
+  padding: 0.1rem 0.3rem;
+  font-size: 0.875em;
+}
+.document-editor pre {
+  background: var(--muted);
+  border-radius: 8px;
+  padding: 0.75rem 0.9rem;
+  overflow-x: auto;
+}
+.document-editor pre code {
+  background: none;
+  padding: 0;
+}
+.document-editor hr {
+  border-color: var(--border);
+  margin: 1.25rem 0;
+}
+.document-editor a {
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}

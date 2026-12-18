@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f6ff"/>
+      <stop offset="0.48" stop-color="#eef0ff"/>
+      <stop offset="1" stop-color="#fbf6fb"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#6d5df0" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#818cf8" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f6b45c" stop-opacity="0.5"/>
+      <stop offset="0.55" stop-color="#fbd38d" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#fbd38d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowC" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.45"/>
+      <stop offset="0.6" stop-color="#c4b5fd" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#c4b5fd" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="silkDeep" x1="0" y1="0.8" x2="1" y2="0.1">
+      <stop offset="0" stop-color="#2e1f8f"/>
+      <stop offset="0.35" stop-color="#4338ca"/>
+      <stop offset="0.68" stop-color="#7c6cf2"/>
+      <stop offset="1" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <linearGradient id="silkMid" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#4338ca" stop-opacity="0.9"/>
+      <stop offset="0.42" stop-color="#6366f1" stop-opacity="0.75"/>
+      <stop offset="0.75" stop-color="#a5b4fc" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#e0e7ff" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="silkWarm" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#f6b45c" stop-opacity="0.85"/>
+      <stop offset="0.45" stop-color="#fcd9a8" stop-opacity="0.7"/>
+      <stop offset="0.8" stop-color="#e9d5ff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#c4b5fd" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="silkMist" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef2ff" stop-opacity="0.9"/>
+      <stop offset="0.5" stop-color="#ddd6fe" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#fce7f3" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="trail" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#4338ca" stop-opacity="0.1"/>
+      <stop offset="0.5" stop-color="#4338ca" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#f6b45c" stop-opacity="0.6"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="silk" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="1.4"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="11" result="noise"/>
+      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0.22  0 0 0 0 0.18  0 0 0 0 0.45  0 0 0 0.5 0"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#base)"/>
+
+  <!-- atmospheric light -->
+  <ellipse cx="250" cy="170" rx="640" ry="460" fill="url(#glowA)"/>
+  <ellipse cx="1330" cy="140" rx="520" ry="380" fill="url(#glowB)"/>
+  <ellipse cx="1210" cy="890" rx="620" ry="430" fill="url(#glowC)"/>
+  <ellipse cx="620" cy="760" rx="520" ry="340" fill="url(#glowA)" opacity="0.5"/>
+
+  <!-- distant washed ribbons -->
+  <g filter="url(#soft)" opacity="0.55">
+    <path d="M-120 420 C 180 240 430 520 700 400 C 980 275 1130 60 1720 130 L1720 260 C 1180 200 1000 420 730 520 C 450 625 200 420 -120 600 Z" fill="url(#silkMist)"/>
+    <path d="M-120 880 C 240 700 470 820 760 660 C 1030 510 1220 600 1720 380 L1720 600 C 1260 760 1040 680 790 820 C 500 980 240 900 -120 1020 Z" fill="url(#silkMid)" opacity="0.5"/>
+  </g>
+
+  <!-- main sweeping silk band -->
+  <g filter="url(#silk)">
+    <path d="M-140 980 C 90 850 180 640 430 560 C 690 476 800 610 1030 470 C 1230 348 1320 160 1700 110 L1700 300 C 1380 350 1290 520 1100 640 C 860 792 720 700 500 782 C 290 860 170 1010 -60 1090 Z" fill="url(#silkDeep)" opacity="0.78"/>
+    <path d="M-120 1060 C 160 900 300 800 520 760 C 760 716 910 800 1130 620 C 1310 474 1440 420 1720 360 L1720 530 C 1450 580 1350 660 1200 800 C 1010 980 800 900 590 930 C 370 962 240 1070 40 1120 Z" fill="url(#silkMid)" opacity="0.82"/>
+    <path d="M-100 900 C 120 810 270 690 470 640 C 690 586 820 680 1030 560 C 1220 452 1360 330 1700 300 L1700 360 C 1390 392 1260 520 1080 628 C 870 752 700 680 500 730 C 300 780 160 890 -80 990 Z" fill="url(#silkWarm)" opacity="0.62"/>
+    <path d="M-80 700 C 170 610 320 500 520 480 C 750 458 860 520 1060 420 C 1230 336 1340 240 1620 220 C 1380 270 1250 380 1080 472 C 870 586 740 548 540 586 C 330 626 160 730 -60 810 Z" fill="url(#silkMist)" opacity="0.65"/>
+  </g>
+
+  <!-- satin folds, glassy sheen and highlights -->
+  <g filter="url(#silk)">
+    <path d="M-40 1020 C 150 880 270 780 460 744 C 580 722 640 756 700 780 C 540 760 400 786 270 870 C 170 934 100 1000 48 1060 Z" fill="url(#sheen)" opacity="0.6"/>
+    <path d="M690 632 C 910 570 990 512 1130 430 C 1250 360 1360 300 1530 280 C 1390 330 1290 410 1180 492 C 1030 602 890 652 744 690 Z" fill="url(#sheen)" opacity="0.46"/>
+    <path d="M120 720 C 300 620 420 560 560 544 C 700 528 800 560 930 500 C 800 594 690 584 560 602 C 410 622 280 700 170 760 Z" fill="url(#sheen)" opacity="0.34"/>
+  </g>
+
+  <!-- fine light trails following the flow -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M-40 950 C 140 840 250 686 470 618 C 690 550 810 660 1030 524 C 1220 408 1320 250 1640 204" stroke="url(#trail)" stroke-width="2.4" opacity="0.8"/>
+    <path d="M-40 1004 C 190 870 320 744 530 700 C 740 656 880 748 1100 588 C 1270 464 1400 400 1640 352" stroke="#ffffff" stroke-width="1.6" opacity="0.85"/>
+    <path d="M20 806 C 200 712 340 596 520 560 C 710 522 830 586 1000 474 C 1160 370 1280 280 1540 250" stroke="url(#trail)" stroke-width="1.8" opacity="0.65"/>
+    <path d="M-60 1064 C 170 936 310 842 520 806 C 730 770 900 846 1120 688 C 1300 558 1450 496 1680 452" stroke="#f6b45c" stroke-width="1.5" opacity="0.5"/>
+    <path d="M180 678 C 330 604 460 552 600 536 C 740 520 840 552 980 476" stroke="#4338ca" stroke-width="1.2" opacity="0.35"/>
+    <path d="M980 910 C 1120 846 1260 742 1400 640 C 1490 574 1560 520 1660 486" stroke="#ffffff" stroke-width="1.4" opacity="0.6"/>
+  </g>
+
+  <!-- luminous accents -->
+  <g filter="url(#soft)">
+    <circle cx="1330" cy="154" r="58" fill="#f6b45c" opacity="0.45"/>
+    <circle cx="292" cy="640" r="74" fill="#818cf8" opacity="0.35"/>
+    <circle cx="1170" cy="894" r="90" fill="#c4b5fd" opacity="0.35"/>
+  </g>
+  <g fill="#ffffff">
+    <circle cx="1318" cy="140" r="4.5" opacity="0.85"/>
+    <circle cx="1462" cy="232" r="2.4" opacity="0.75"/>
+    <circle cx="254" cy="614" r="3.2" opacity="0.7"/>
+    <circle cx="858" cy="546" r="2.6" opacity="0.8"/>
+    <circle cx="1124" cy="894" r="3.8" opacity="0.65"/>
+    <circle cx="486" cy="748" r="2.2" opacity="0.7"/>
+  </g>
+
+  <!-- fine paper grain -->
+  <rect width="1600" height="1000" filter="url(#grain)" opacity="0.24"/>
+</svg>

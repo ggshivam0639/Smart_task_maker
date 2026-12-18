@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="ripple avatar">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#1e1b4b"/></linearGradient><linearGradient id="w" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5eead4"/><stop offset="1" stop-color="#818cf8"/></linearGradient><linearGradient id="w2" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6b45c"/><stop offset="1" stop-color="#f6b45c" stop-opacity="0"/></linearGradient><clipPath id="c"><circle cx="48" cy="48" r="48"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="96" height="96" fill="url(#b)"/>
+  <circle cx="26" cy="24" r="26" fill="#5eead4" opacity=".16"/>
+  <path d="M-8 62C18 42 34 78 62 56s30-30 46-26v74H-8z" fill="url(#w)" opacity=".75"/>
+  <path d="M-8 74C16 54 38 86 64 66s26-22 42-18v56H-8z" fill="#1e1b4b" opacity=".55"/>
+  <path d="M-8 84c22-16 40 8 64-8s28-16 48-10" fill="none" stroke="url(#w2)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M10 40c14-12 26 2 40-6" fill="none" stroke="#e0e7ff" stroke-width="2" stroke-linecap="round" opacity=".6"/></g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="dune avatar">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4c1d95"/><stop offset="1" stop-color="#9d174d"/></linearGradient><linearGradient id="d1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fde68a"/><stop offset="1" stop-color="#f6b45c"/></linearGradient><linearGradient id="d2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c4b5fd"/><stop offset="1" stop-color="#6d28d9"/></linearGradient><clipPath id="c"><circle cx="48" cy="48" r="48"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="96" height="96" fill="url(#b)"/>
+  <circle cx="66" cy="30" r="17" fill="url(#d1)"/>
+  <circle cx="66" cy="30" r="24" fill="#fde68a" opacity=".14"/>
+  <path d="M-6 58c22-14 40-6 58 2s30 8 50-6v48H-6z" fill="#5b21b6" opacity=".85"/>
+  <path d="M-6 68c24-12 42 4 60 6s28-2 48-14v42H-6z" fill="url(#d2)" opacity=".9"/>
+  <path d="M-6 82c26-10 44 4 64 2s24-6 44-14v32H-6z" fill="#2e1065"/>
+  <path d="M12 46c12-5 22-5 34 0" fill="none" stroke="#fde68a" stroke-width="1.6" stroke-linecap="round" opacity=".7"/></g>
+</svg>

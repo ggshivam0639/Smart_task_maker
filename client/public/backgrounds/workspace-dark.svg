@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#131021"/>
+      <stop offset="0.55" stop-color="#141226"/>
+      <stop offset="1" stop-color="#11101e"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#5b50e8" stop-opacity="0.2"/>
+      <stop offset="0.6" stop-color="#4338ca" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#4338ca" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f6b45c" stop-opacity="0.13"/>
+      <stop offset="0.6" stop-color="#d97706" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#d97706" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="silkA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366f1" stop-opacity="0.34"/>
+      <stop offset="0.5" stop-color="#818cf8" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#c084fc" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="silkB" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6b45c" stop-opacity="0.22"/>
+      <stop offset="0.5" stop-color="#a78bfa" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#4338ca" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="silkC" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#818cf8" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#312e81" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="trail" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a5b4fc" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#a5b4fc" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#f6b45c" stop-opacity="0.22"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" result="noise"/>
+      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0.6  0 0 0 0 0.55  0 0 0 0 1  0 0 0 0.3 0"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#base)"/>
+
+  <!-- quiet atmosphere -->
+  <ellipse cx="1290" cy="70" rx="640" ry="420" fill="url(#glowA)"/>
+  <ellipse cx="-40" cy="890" rx="640" ry="430" fill="url(#glowB)"/>
+  <ellipse cx="1530" cy="930" rx="520" ry="360" fill="url(#glowA)" opacity="0.55"/>
+
+  <!-- calm edge ribbons -->
+  <g filter="url(#soft)" opacity="0.7">
+    <path d="M1110 -100 C 1250 90 1330 230 1700 250 L1700 -100 Z" fill="url(#silkA)"/>
+    <path d="M-100 720 C 120 690 250 800 380 1000 L-100 1060 Z" fill="url(#silkB)"/>
+  </g>
+  <path d="M1180 -80 C 1310 110 1430 220 1700 240 L1700 330 C 1420 306 1280 190 1130 10 Z" fill="url(#silkA)" opacity="0.7"/>
+  <path d="M1340 -40 C 1450 100 1540 170 1700 190 L1700 236 C 1510 214 1400 132 1280 20 Z" fill="url(#silkB)" opacity="0.55"/>
+  <path d="M-100 760 C 90 742 220 826 330 1000 L-100 1040 Z" fill="url(#silkB)" opacity="0.6"/>
+  <path d="M-100 880 C 70 866 160 930 230 1000 L-100 1020 Z" fill="url(#silkC)" opacity="0.75"/>
+  <path d="M1360 900 C 1450 846 1540 840 1700 890 L1700 1000 L1420 1000 Z" fill="url(#silkA)" opacity="0.42"/>
+
+  <!-- delicate light trails -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M1120 -20 C 1260 150 1390 236 1680 274" stroke="url(#trail)" stroke-width="1.6" opacity="0.6"/>
+    <path d="M1210 -40 C 1340 118 1460 188 1680 212" stroke="#c7d2fe" stroke-width="1.1" opacity="0.35"/>
+    <path d="M-40 800 C 90 790 190 860 286 1000" stroke="url(#trail)" stroke-width="1.5" opacity="0.55"/>
+    <path d="M1440 930 C 1520 890 1590 886 1680 910" stroke="url(#trail)" stroke-width="1.3" opacity="0.45"/>
+  </g>
+
+  <g fill="#e0e7ff">
+    <circle cx="1476" cy="170" r="2.4" opacity="0.65"/>
+    <circle cx="1330" cy="104" r="1.6" opacity="0.55"/>
+    <circle cx="118" cy="812" r="2" opacity="0.55"/>
+    <circle cx="228" cy="934" r="1.5" opacity="0.5"/>
+  </g>
+
+  <rect width="1600" height="1000" filter="url(#grain)" opacity="0.16"/>
+</svg>
